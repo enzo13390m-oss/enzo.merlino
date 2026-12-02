@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Enzo Merlino – Élève ingénieur systèmes et management de l'innovation</title>
+  <meta name="description" data-i18n-attr="content:meta.desc" content="Élève ingénieur en systèmes (INSA Toulouse) et en management de l'innovation (TSM), formé au Lean Six Sigma. À la recherche d'un stage de fin d'études de 6 mois dès février 2027.">
+  <meta name="theme-color" content="#8e1fb8">
+  <meta property="og:type" content="website">
+  <meta property="og:title" data-i18n-attr="content:meta.title" content="Enzo Merlino – Élève ingénieur systèmes et management de l'innovation">
+  <meta property="og:description" data-i18n-attr="content:meta.ogdesc" content="Double diplôme INSA Toulouse / TSM. Stage de fin d'études de 6 mois dès février 2027.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+
+  <script>
+    /* Applique le thème choisi avant l'affichage (évite un flash). */
+    try { var t = localStorage.getItem("theme"); if (t) document.documentElement.setAttribute("data-theme", t); } catch (e) {}
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip" href="#main" data-i18n="skip">Aller au contenu</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__row">
+      <a class="brand" href="#top" aria-label="Enzo Merlino">
+        <svg class="brand__mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#1d1530"/><path d="M14 18h20M14 32h16M14 46h20M14 18v28" stroke="#c98bea" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M38 46V18l8 14 8-14v28" stroke="#5cd3c8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/></svg>
+        <span>Enzo Merlino</span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Navigation principale" data-i18n-attr="aria-label:nav.label">
+        <a href="#experience" data-i18n="nav.experience">Expérience</a>
+        <a href="#formation" data-i18n="nav.education">Formation</a>
+        <a href="#competences" data-i18n="nav.skills">Compétences</a>
+        <a href="projects.html" data-i18n="nav.projects">Projets</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="tools">
+        <div class="lang" role="group" aria-label="Langue" data-i18n-attr="aria-label:lang.label">
+          <button type="button" data-lang="fr" aria-pressed="true" lang="fr" title="Français">FR</button>
+          <button type="button" data-lang="en" aria-pressed="false" lang="en" title="English">EN</button>
+        </div>
+        <button class="icon-btn" type="button" id="theme-toggle" aria-label="Changer de thème" data-i18n-attr="aria-label:theme.toggle">
+          <svg class="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" type="button" id="menu-toggle" aria-expanded="false" aria-controls="nav" aria-label="Menu" data-i18n-attr="aria-label:menu.label">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Accueil ===== -->
+    <section class="hero" id="top">
+      <div class="wrap hero__grid">
+        <div>
+          <p class="status"><span class="status__dot" aria-hidden="true"></span><span data-i18n="hero.status">Disponible pour un stage de fin d'études de 6 mois, dès février 2027</span></p>
+          <h1 class="name"><span>Enzo</span><span>Merlino</span></h1>
+          <p class="role" data-i18n="hero.role">Élève ingénieur en systèmes, double diplôme INSA Toulouse et TSM</p>
+          <p class="lead" data-i18n="hero.lead">Je combine l'ingénierie des systèmes et le <strong>management de l'innovation</strong>. Formé au <strong>Lean Six Sigma (Green Belt)</strong>, j'ai de l'expérience terrain en amélioration de la production : chronométrage, analyse de déroulement et suivi des KPI. Je cherche un stage de fin d'études qui mêle mes deux diplômes, avec une dimension managériale ou innovante.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="projects.html" data-i18n="hero.projects">Voir mes projets</a>
+            <a class="btn" href="assets/CV-Enzo-Merlino.pdf" download data-cv>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0l-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+              <span data-i18n="hero.cv">Télécharger mon CV</span>
+            </a>
+            <a class="btn btn--quiet" href="#contact" data-i18n="hero.contact">Me contacter</a>
+          </div>
+        </div>
+
+        <figure class="diagram">
+          <div class="diagram__blocks">
+            <div class="block block--insa">
+              <p class="block__name">INSA Toulouse</p>
+              <ul class="block__rows">
+                <li data-i18n="dg.insa1">Ingénierie des systèmes (5A)</li>
+                <li data-i18n="dg.insa2">Génie mécanique</li>
+              </ul>
+            </div>
+            <div class="block block--tsm">
+              <p class="block__name">TSM</p>
+              <ul class="block__rows">
+                <li data-i18n="dg.tsm1">Management de l'innovation (M2)</li>
+                <li data-i18n="dg.tsm2">Management stratégique (M1)</li>
+              </ul>
+            </div>
+          </div>
+          <div class="bus" aria-hidden="true"><span class="bus__l"></span><span class="bus__r"></span><span class="bus__stem"></span></div>
+          <div class="me"><img src="assets/enzo.jpg" width="420" height="420" alt="Portrait d'Enzo Merlino" data-i18n-attr="alt:hero.photoAlt"></div>
+          <figcaption data-i18n="dg.caption">Ingénierie des systèmes + management de l'innovation</figcaption>
+        </figure>
+      </div>
+
+      <div class="wrap">
+        <ul class="facts">
+          <li data-i18n="facts.place">Toulouse / Aubagne</li>
+          <li data-i18n="facts.licence">Permis B</li>
+          <li data-i18n="facts.english">Anglais B2 (TOEIC 825)</li>
+          <li data-i18n="facts.french">Français langue maternelle</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Expérience ===== -->
+    <section class="section" id="experience">
+      <div class="wrap section__grid">
+        <h2 data-i18n="exp.title">Expérience</h2>
+        <div>
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when" data-i18n="exp.itas.when">Juin à septembre 2026</p>
+              <p class="entry__where" data-i18n="exp.itas.where">Beauzelle</p>
+            </div>
+            <div>
+              <h3>ITAS</h3>
+              <p class="entry__sub" data-i18n="exp.itas.role">Stage de 4e année</p>
+              <ul>
+                <li data-i18n="exp.itas.1">Rédaction de modes opératoires machines</li>
+                <li data-i18n="exp.itas.2">Amélioration de la production : chronométrage et analyse de déroulement sur 250 h</li>
+                <li data-i18n="exp.itas.3">Suivi des KPI</li>
+                <li data-i18n="exp.itas.4">Participation à la création d'un outil web d'inventaire</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when">2025</p>
+              <p class="entry__where" data-i18n="exp.tls.where">Formula Student</p>
+            </div>
+            <div>
+              <h3>TLS'e Racing</h3>
+              <p class="entry__sub" data-i18n="exp.tls.role">Membre du pôle marketing et communication</p>
+              <ul>
+                <li data-i18n="exp.tls.1">Organisation d'événements et communication sur les réseaux sociaux</li>
+                <li data-i18n="exp.tls.2">Recherche de sponsors et de mécènes</li>
+                <li data-i18n="exp.tls.3">Fonctionnement agile (Scrum) avec reporting hebdomadaire</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when" data-i18n="exp.hepia.when">Semestre Erasmus, 3e année</p>
+              <p class="entry__where" data-i18n="exp.hepia.where">HEPIA, Genève (Suisse)</p>
+            </div>
+            <div>
+              <h3 data-i18n="exp.hepia.title">Projet parc d'imprimantes 3D</h3>
+              <ul>
+                <li data-i18n="exp.hepia.1">Étude de marché, puis cahier des charges avec dimensionnement de la ventilation, présenté aux enseignants</li>
+                <li data-i18n="exp.hepia.2">Budget de 30 000 CHF et coût d'entretien estimé à 6 000 CHF/an</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when" data-i18n="exp.insa.when">Cursus INSA</p>
+              <p class="entry__where">Toulouse</p>
+            </div>
+            <div>
+              <h3 data-i18n="exp.insa.title">Projets d'équipe</h3>
+              <ul>
+                <li data-i18n="exp.insa.1">Gyropode type Segway : temps réel embarqué, Raspberry Pi, ESP32</li>
+                <li data-i18n="exp.insa.2">Contrôleur de véhicule (ADAS)</li>
+                <li data-i18n="exp.insa.3">Dimensionnement d'un drone haute vitesse</li>
+              </ul>
+              <a class="entry__link" href="projects.html" data-i18n="exp.insa.link">Voir les projets</a>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when" data-i18n="exp.summer.when">Depuis juillet 2023</p>
+              <p class="entry__where" data-i18n="exp.summer.where">Auriol, Aubagne, La Ciotat</p>
+            </div>
+            <div>
+              <h3 data-i18n="exp.summer.title">Expériences d'été</h3>
+              <p class="entry__text" data-i18n="exp.summer.text">Un emploi chaque été dans différentes entreprises : Airmod, Casino, LHG et McDonald's.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Formation ===== -->
+    <section class="section" id="formation">
+      <div class="wrap section__grid">
+        <h2 data-i18n="edu.title">Formation</h2>
+        <div>
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when">2025 – 2027</p>
+              <p class="entry__where">Toulouse</p>
+            </div>
+            <div>
+              <h3>Toulouse School of Management (TSM)</h3>
+              <p class="entry__sub" data-i18n="edu.tsm.sub">Double diplôme INSA / TSM</p>
+              <ul>
+                <li data-i18n="edu.tsm.1">M2 Management de l'innovation</li>
+                <li data-i18n="edu.tsm.2">M1 Management stratégique</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when">2022 – 2027</p>
+              <p class="entry__where">Toulouse</p>
+            </div>
+            <div>
+              <h3>Institut National des Sciences Appliquées (INSA)</h3>
+              <p class="entry__sub" data-i18n="edu.insa.sub">Génie mécanique, spécialité Ingénierie des systèmes</p>
+              <ul>
+                <li data-i18n="edu.insa.1">Semestre Erasmus (3e année) à l'HEPIA, Genève (Suisse)</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="entry">
+            <div class="entry__meta">
+              <p class="entry__when">2020 – 2022</p>
+              <p class="entry__where">La Ciotat</p>
+            </div>
+            <div>
+              <h3>Lycée de la Méditerranée</h3>
+              <p class="entry__sub" data-i18n="edu.lycee.sub">Sciences et Technologies de l'Ingénierie et du Développement Durable (STI2D)</p>
+              <ul>
+                <li data-i18n="edu.lycee.1">Spécialité Innovation Technologique et Éco-conception (ITEC)</li>
+                <li data-i18n="edu.lycee.2">Baccalauréat, mention « Très Bien »</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Compétences ===== -->
+    <section class="section" id="competences">
+      <div class="wrap section__grid">
+        <h2 data-i18n="skills.title">Compétences</h2>
+        <div>
+          <div class="skill">
+            <p class="skill__name" data-i18n="skills.ci">Amélioration continue</p>
+            <ul class="chips">
+              <li class="chip">Lean Six Sigma (Green Belt)</li>
+              <li class="chip" data-i18n="skills.ci.1">Chronométrage</li>
+              <li class="chip">KPI</li>
+              <li class="chip">Scrum</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <p class="skill__name" data-i18n="skills.pre">Avant-projet</p>
+            <ul class="chips">
+              <li class="chip" data-i18n="skills.pre.1">Étude d'opportunité</li>
+              <li class="chip" data-i18n="skills.pre.2">Cahier des charges</li>
+              <li class="chip">FAST</li>
+              <li class="chip" data-i18n="skills.pre.3">AMDEC</li>
+              <li class="chip">SysML (Cameo)</li>
+              <li class="chip">Arcadia</li>
+              <li class="chip" data-i18n="skills.pre.4">ACV</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <p class="skill__name" data-i18n="skills.design">Conception</p>
+            <ul class="chips">
+              <li class="chip" data-i18n="skills.design.1">Dimensionnement</li>
+              <li class="chip" data-i18n="skills.design.2">Calcul de structure</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <p class="skill__name">Machine learning</p>
+            <ul class="chips">
+              <li class="chip" data-i18n="skills.ml.1">Création et entraînement de modèles</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <p class="skill__name" data-i18n="skills.cad">CAO et modélisation</p>
+            <ul class="chips">
+              <li class="chip">Creo</li><li class="chip">CATIA</li><li class="chip">SolidWorks</li><li class="chip">OpenModelica</li><li class="chip">Simulink</li>
+            </ul>
+          </div>
+          <div class="skill">
+            <p class="skill__name" data-i18n="skills.prog">Programmation</p>
+            <ul class="chips"><li class="chip">Python</li><li class="chip">Matlab</li></ul>
+          </div>
+          <div class="skill">
+            <p class="skill__name" data-i18n="skills.sim">Simulation 3D</p>
+            <ul class="chips"><li class="chip">ANSYS</li><li class="chip">RobotStudio</li></ul>
+          </div>
+          <div class="skill">
+            <p class="skill__name">ERP</p>
+            <ul class="chips">
+              <li class="chip">SAP (SD, MM)</li>
+              <li class="chip chip--note" data-i18n="skills.erp.1">en autoformation</li>
+            </ul>
+          </div>
+
+          <div class="soft">
+            <p class="soft__name">Soft skills</p>
+            <ul>
+              <li data-i18n="soft.1">Esprit collaboratif</li>
+              <li data-i18n="soft.2">Communication</li>
+              <li data-i18n="soft.3">Rigueur</li>
+              <li data-i18n="soft.4">Aisance relationnelle</li>
+              <li data-i18n="soft.5">Curiosité</li>
+              <li data-i18n="soft.6">Adaptabilité</li>
+              <li data-i18n="soft.7">Leadership</li>
+              <li data-i18n="soft.8">Autonomie</li>
+              <li data-i18n="soft.9">Organisation</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Langues, certifications, engagement ===== -->
+    <section class="section" id="plus">
+      <div class="wrap section__grid">
+        <h2 data-i18n="more.title">Langues et engagement</h2>
+        <div class="pair">
+          <div>
+            <h3 data-i18n="more.lang">Langues</h3>
+            <ul>
+              <li data-i18n="more.lang.1"><strong>Anglais :</strong> B2 (TOEIC 825)</li>
+              <li data-i18n="more.lang.2"><strong>Français :</strong> langue maternelle</li>
+              <li data-i18n="more.lang.3"><strong>Allemand, italien :</strong> notions</li>
+            </ul>
+          </div>
+          <div>
+            <h3 data-i18n="more.cert">Certifications</h3>
+            <ul>
+              <li data-i18n="more.cert.1">Formation Green Belt Lean Six Sigma</li>
+              <li data-i18n="more.cert.2">Formation télépilote de drone (moins de 250 g)</li>
+            </ul>
+          </div>
+          <div class="pair__wide">
+            <h3 data-i18n="more.vol">Vie associative</h3>
+            <p data-i18n="more.vol.1">Projet humanitaire : convoi de deux autocars vers l'Ukraine pour livrer une unité médicale mobile (conteneur) et des denrées alimentaires, puis rapatrier des femmes et des enfants.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Passerelle vers les projets ===== -->
+    <section class="section" id="projets">
+      <div class="wrap">
+        <div class="cta-band">
+          <div>
+            <h2 data-i18n="cta.title">Mes projets</h2>
+            <p data-i18n="cta.text">Projets d'école, d'équipe et de stage, avec le contexte, mon rôle et les outils utilisés.</p>
+          </div>
+          <a class="btn" href="projects.html" data-i18n="cta.button">Voir tous les projets</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="section" id="contact">
+      <div class="wrap section__grid">
+        <h2 data-i18n="contact.title">Contact</h2>
+        <div>
+          <p class="contact__lead" data-i18n="contact.lead">Un stage de fin d'études de 6 mois dès février 2027, une question sur mon parcours : écrivez-moi.</p>
+          <div class="contact__links">
+            <a class="btn btn--primary" href="#" data-contact="email"><span data-i18n="contact.email">Envoyer un e-mail</span></a>
+            <a class="btn btn--quiet" href="#" data-contact="linkedin" target="_blank" rel="noopener" hidden>LinkedIn</a>
+            <a class="btn btn--quiet" href="#" data-contact="github" target="_blank" rel="noopener" hidden>GitHub</a>
+          </div>
+          <p class="contact__place"><a class="contact__mail" data-contact-text="email" href="#" hidden></a></p>
+          <p class="contact__place" data-i18n="contact.place">Basé à Toulouse et Aubagne. Permis B.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>© 2026 Enzo Merlino</p>
+      <a href="#top" data-i18n="footer.top">Retour en haut</a>
+    </div>
+  </footer>
+
+  <script src="js/site-config.js"></script>
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
